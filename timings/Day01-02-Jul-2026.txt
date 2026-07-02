@@ -1,0 +1,5 @@
+30 mins - Integrated Git Bash with Github
+1 HR -   Read About Git and Basic Commands
+2 HR -   Linux & Basic Commmands
+1 HR -   Interview Questions Realted to Linux
+15 Mins - Coding Pratice
